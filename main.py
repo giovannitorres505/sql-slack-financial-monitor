@@ -96,7 +96,7 @@ def check_high_withdrawals():
             connection.close()
 
 if __name__ == "__main__":
-    print("🚀 Monitoramento iniciado...")
+    print("Monitoramento iniciado...")
     while True:
         check_high_withdrawals()
         time.sleep(60)
